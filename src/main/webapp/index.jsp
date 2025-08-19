@@ -9,10 +9,27 @@
 <body>
     <h1>Wiring</h1>
     <%
-        StudentService service = AppContext.getInstance().getBean("studentService", StudentService.class);
-        for(Student student : service.getStudents()){
-            out.println(student.getName()+":"+student.getId());
+        StudentService studentService = AppContext.getInstance()
+                .getBean("studentService", StudentService.class);
+
+
+        for(Student student : studentService.getStudents()){
+            out.println("<p>"+student.getName()+"</p>");
         }
+
+    %>
+
+
+
+    <h2>Hola mundo</h2>
+    <form action="student" method="post">
+        <input placeholder="Codigo" name="id">
+        <input placeholder="Nombre" name="name">
+        <input placeholder="ID del curso" name="courseId">
+        <button>Crear</button>
+    </form>
+    <%
+
     %>
 </body>
 </html>

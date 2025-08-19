@@ -27,6 +27,15 @@ public class StudentServlet extends HttpServlet {
     //JSP -> Form que envia los datos al sigueinte metodo
     @Override
     protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-        studentService.addStudent(new Student("A","B","C"));
+        System.out.println(">>>>" + req.getParameter("courseId"));
+        studentService.addStudent(
+                new Student(
+                        req.getParameter("id"),
+                        req.getParameter("name"),
+                        req.getParameter("courseId")
+                ));
+        resp.sendRedirect("./");
     }
+
+
 }

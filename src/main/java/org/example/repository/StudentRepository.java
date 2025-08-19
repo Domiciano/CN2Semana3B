@@ -16,11 +16,16 @@ public class StudentRepository {
         students.add(student);
     }
 
-    public void initRepository() {
+    public void initRepo(){
         students.add(new Student(
                 "A001",
-                "Alfa Alfa",
-                "-1"
+                "Melissa Hurtado",
+                ""
+        ));
+        students.add(new Student(
+                "A002",
+                "Renzo Mosquera",
+                ""
         ));
     }
 
