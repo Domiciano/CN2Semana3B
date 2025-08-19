@@ -16,4 +16,12 @@ public class StudentRepository {
         students.add(student);
     }
 
+    public void initRepository() {
+        students.add(new Student(
+                "A001",
+                "Alfa Alfa",
+                "-1"
+        ));
+    }
+
 }
