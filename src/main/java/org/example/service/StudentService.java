@@ -3,19 +3,19 @@ package org.example.service;
 import org.example.model.Student;
 import org.example.repository.CourseRepository;
 import org.example.repository.StudentRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 
+@Service
 public class StudentService {
 
-
+    @Autowired
     private StudentRepository studentRepository;
+    @Autowired
     private CourseRepository courseRepository;
 
-    public StudentService(StudentRepository studentRepository, CourseRepository courseRepository) {
-        this.studentRepository = studentRepository;
-        this.courseRepository = courseRepository;
-    }
 
     public void addStudent(Student student) {
         //Regla de no duplicidad

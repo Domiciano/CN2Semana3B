@@ -1,9 +1,11 @@
 package org.example.repository;
 
 import org.example.model.Student;
+import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
 
+@Repository
 public class StudentRepository {
 
     private ArrayList<Student> students = new ArrayList<>();
